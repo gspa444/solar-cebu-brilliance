@@ -10,3 +10,4 @@
 - [x] Update homepage top-bar name and introduction as requested
 - [x] Add a generated Philippine luxury solar home beneath the coastal first section; name and image verified on desktop/mobile
 - [x] Hide the "Edit with Lovable" badge on the published site
+- [x] Update savings calculator rate range to ₱15 – ₱18 / kWh and re-price estimates on it

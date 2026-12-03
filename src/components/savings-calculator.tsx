@@ -20,8 +20,8 @@ export function SavingsCalculator() {
   const [type, setType] = useState<PropertyType>("residential");
 
   const results = useMemo(() => {
-    // Local utility baseline: PHP 12-15/kWh. Use a mid 13.5 for residential, 12.5 for commercial (large user).
-    const rate = type === "residential" ? 13.5 : 12.5;
+    // Local utility baseline: PHP 15-18/kWh. Use a mid 16.5 for residential, 15.5 for commercial (large user).
+    const rate = type === "residential" ? 16.5 : 15.5;
     const monthlyKwh = bill / rate;
     // Average Cebu peak-sun-hours ~ 5 h/day, ~150 h/month. Sized to cover ~85% of load (residential)
     // or 75% of load (commercial accounts for usage spread + peak-shaving).
@@ -138,7 +138,7 @@ export function SavingsCalculator() {
 
               <div className="mt-6 flex items-center gap-2 text-xs text-muted-foreground">
                 <Sun className="h-3.5 w-3.5 text-[color:var(--gold)]" />
-                Calibrated to Visayas rates: ₱12 – ₱15 / kWh.
+                Calibrated to Visayas rates: ₱15 – ₱18 / kWh.
               </div>
             </div>
           </div>
